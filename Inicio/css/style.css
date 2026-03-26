@@ -1,0 +1,43 @@
+
+header {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+nav a {
+    margin: 10px;
+    color: black;
+    text-decoration: none;
+}
+nav a:hover {
+    color: red; 
+}
+
+
+div {
+    border: 1px solid black;
+    border-radius: 10px; 
+    box-shadow: 5px 5px 10px gray; 
+    margin: 20px; 
+    padding: 15px;
+}
+
+
+.caja1 p {
+    color: green;
+    font-size: 20px;
+}
+.caja2 h2 {
+    color: purple;
+    text-align: right;
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
